@@ -1,0 +1,44 @@
+{
+  "enabled": true,
+  "maxAttemptsPerTest": 3,
+  "coverageThresholds": {
+    "lines": 80,
+    "branches": 80,
+    "functions": 80,
+    "statements": 80
+  },
+  "performanceThresholds": {
+    "maxSuiteTime": 30000,
+    "maxTestTime": 1000,
+    "avgTestTime": 250
+  },
+  "excludePatterns": [
+    "**/*.integration.test.js",
+    "**/*.e2e.test.js"
+  ],
+  "reportPath": "./test-reports",
+  "autoFix": true,
+  "verboseLogging": false,
+  "gradingThresholds": {
+    "A": {
+      "coverage": 90,
+      "performance": 5000,
+      "weakAssertions": 5
+    },
+    "B": {
+      "coverage": 80,
+      "performance": 15000,
+      "weakAssertions": 10
+    },
+    "C": {
+      "coverage": 70,
+      "performance": 30000,
+      "weakAssertions": 25
+    },
+    "D": {
+      "coverage": 60,
+      "performance": 60000,
+      "weakAssertions": 40
+    }
+  }
+}

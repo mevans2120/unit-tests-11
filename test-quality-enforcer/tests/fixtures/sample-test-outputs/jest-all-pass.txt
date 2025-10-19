@@ -1,0 +1,16 @@
+ PASS  src/utils.test.js
+  Utils
+    ✓ should process valid input (3 ms)
+    ✓ should handle null input (1 ms)
+    ✓ should handle edge cases (2 ms)
+
+ PASS  src/auth.test.js
+  Authentication
+    ✓ should authenticate valid user (5 ms)
+    ✓ should reject invalid credentials (2 ms)
+
+Test Suites: 2 passed, 2 total
+Tests:       5 passed, 5 total
+Snapshots:   0 total
+Time:        1.234 s
+Ran all test suites.

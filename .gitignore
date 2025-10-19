@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Hybrid Memory Bank - automated session storage (not tracked in git)
+.claude-memory/
+
+# Session archives and state
+.claude-memory/sessions/
+.claude-memory/patterns/
+.claude-memory/tech-stack/

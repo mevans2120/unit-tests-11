@@ -1,0 +1,22 @@
+ FAIL  src/async.test.js
+  Async Operations
+    ✕ should fetch data successfully (5023 ms)
+
+  ● Async Operations › should fetch data successfully
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Use jest.setTimeout(newTimeout) to increase the timeout value, if this is a long-running test."
+
+      8 |   test('should fetch data successfully', async () => {
+      9 |     const data = await fetchData();
+    > 10 |     expect(data).toEqual({ status: 'success' });
+         |     ^
+      11 |   });
+
+      at Object.<anonymous> (src/async.test.js:10:5)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 1 total
+Snapshots:   0 total
+Time:        5.234 s
+Ran all test suites.

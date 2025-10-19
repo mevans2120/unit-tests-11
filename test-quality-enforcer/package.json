@@ -1,0 +1,35 @@
+{
+  "name": "test-quality-enforcer",
+  "version": "1.0.0",
+  "description": "Claude Code plugin that ensures JavaScript test suites achieve 100% passing rates through automated fixing and quality analysis",
+  "main": "src/index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "testing",
+    "test-quality",
+    "jest",
+    "vitest",
+    "mocha"
+  ],
+  "author": "Michael Evans",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@babel/parser": "^7.28.4",
+    "@babel/traverse": "^7.28.4",
+    "@babel/types": "^7.28.4",
+    "jest": "^30.2.0",
+    "uuid": "^9.0.1"
+  }
+}

@@ -1,0 +1,27 @@
+ FAIL  src/component.test.js
+  Component
+    ✕ should render correctly (15 ms)
+
+  ● Component › should render correctly
+
+    expect(received).toMatchSnapshot()
+
+    Snapshot name: `Component should render correctly 1`
+
+    - Snapshot  - 1
+    + Received  + 1
+
+    @@ -1,5 +1,5 @@
+      <div>
+    -   <h1>Hello World</h1>
+    +   <h1>Hello Universe</h1>
+        <p>Welcome</p>
+      </div>
+
+      at Object.<anonymous> (src/component.test.js:8:20)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 1 total
+Snapshots:   1 failed, 1 total
+Time:        0.892 s
+Ran all test suites.

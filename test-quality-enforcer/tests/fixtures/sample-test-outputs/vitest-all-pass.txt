@@ -1,0 +1,15 @@
+ ✓ src/utils.test.js (3)
+   ✓ Utils (3)
+     ✓ should process valid input
+     ✓ should handle null input
+     ✓ should handle edge cases
+
+ ✓ src/auth.test.js (2)
+   ✓ Authentication (2)
+     ✓ should authenticate valid user
+     ✓ should reject invalid credentials
+
+ Test Files  2 passed (2)
+      Tests  5 passed (5)
+   Start at  10:30:15
+   Duration  1.23s

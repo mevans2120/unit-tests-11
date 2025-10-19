@@ -1,0 +1,13 @@
+
+
+  Utils
+    ✓ should process valid input (3ms)
+    ✓ should handle null input (1ms)
+    ✓ should handle edge cases (2ms)
+
+  Authentication
+    ✓ should authenticate valid user (5ms)
+    ✓ should reject invalid credentials (2ms)
+
+
+  5 passing (1.2s)

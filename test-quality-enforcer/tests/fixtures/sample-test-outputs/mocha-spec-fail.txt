@@ -1,0 +1,26 @@
+
+
+  Utils
+    ✓ should process valid input (3ms)
+    1) should handle null input
+    ✓ should handle edge cases (2ms)
+
+  Authentication
+    ✓ should authenticate valid user (5ms)
+    ✓ should reject invalid credentials (2ms)
+
+
+  4 passing (1.5s)
+  1 failing
+
+  1) Utils
+       should handle null input:
+
+      AssertionError: expected null to equal 'default'
+      + expected - actual
+
+      -null
+      +'default'
+
+      at Context.<anonymous> (test/utils.test.js:13:27)
+      at processImmediate (node:internal/timers:478:21)

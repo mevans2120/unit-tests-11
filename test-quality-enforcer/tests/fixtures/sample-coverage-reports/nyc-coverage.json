@@ -1,0 +1,28 @@
+{
+  "total": {
+    "lines": {
+      "total": 200,
+      "covered": 180,
+      "skipped": 0,
+      "pct": 90
+    },
+    "statements": {
+      "total": 250,
+      "covered": 225,
+      "skipped": 0,
+      "pct": 90
+    },
+    "functions": {
+      "total": 50,
+      "covered": 45,
+      "skipped": 0,
+      "pct": 90
+    },
+    "branches": {
+      "total": 80,
+      "covered": 72,
+      "skipped": 0,
+      "pct": 90
+    }
+  }
+}
